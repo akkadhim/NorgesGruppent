@@ -1,0 +1,51 @@
+# ── Large data files (not needed in repo) ──
+NM_NGD_coco_dataset.zip
+NM_NGD_product_images.zip
+data/
+mnt/
+
+# ── Pretrained / base YOLO weights ──
+*.pt
+!submission/run.py
+
+# ── Training artifacts (weights, logs, checkpoints) ──
+artifacts/
+
+# ── Submission zips ──
+*.zip
+
+# ── Python bytecode ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ── Environment / credentials ──
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+secrets.*
+token.*
+
+# ── IDE / editor ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── YOLO config cache ──
+.yolo/
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+
+# ── OS ──
+*.log
+
+.devcontainer/
+.claude/
